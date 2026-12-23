@@ -221,7 +221,7 @@
 ![Langfuse](https://img.shields.io/badge/-Langfuse-000000?style=flat-square)
 ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
-[![Repo](https://img.shields.io/badge/View_Repo-181717?style=flat-square&logo=github&logoColor=white)](#)
+[![Repo](https://img.shields.io/badge/View_Repo-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/jayeshbhoge3-jy/supportpilot)
 
 </td>
 <td width="50%" valign="top">
